@@ -1,0 +1,80 @@
+/* A-4 : styles du formulaire */
+.panel { padding: 28px 0 20px; }
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.search-form label { font-weight: 600; font-size: 18px; }
+.search-form input {
+  flex: 1 1 220px;
+  max-width: 380px;
+  padding: 12px 14px;
+  border: 2px solid var(--green);
+  border-radius: 4px;
+  font-size: 18px;
+}
+.search-form button {
+  padding: 12px 26px;
+  border: 2px solid var(--green);
+  border-radius: 4px;
+  background: var(--green);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.search-form button:hover { background: var(--green-dark); }
+
+.brands { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 16px; }
+.brands button {
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: var(--green);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+/* C-5 : les modèles trouvés */
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 20px 0 28px;
+  border-top: 1px solid var(--line);
+}
+.results li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px 12px;
+}
+.results img {
+  grid-column: 1 / -1;
+  width: 100%;
+  aspect-ratio: 800 / 424;
+  object-fit: contain;
+}
+.results b { font-family: 'Barlow Condensed', Arial, sans-serif; font-size: 22px; }
+.view {
+  padding: 8px 12px;
+  border: 1px solid var(--green);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--green);
+  font-weight: 600;
+  cursor: pointer;
+}
+.view:hover { background: var(--green); color: #fff; }
+.empty { padding: 20px 0; border-top: 1px solid var(--line); color: var(--grey); font-size: 18px; }
+
+/* Ecran de démarrage */
+.start { border-top: 1px solid var(--line); text-align: center; }
+.start img { width: 100%; max-width: 800px; }
+.start p { margin: 0; font-size: 20px; font-weight: 600; }

@@ -1,0 +1,25 @@
+<app-head-bar></app-head-bar>
+
+<div class="container">
+  <!-- C-4 : [autos]="autoList" -> père vers fils
+       D-4 : (selectAutoEvent)="updateAuto($event)" -> fils vers père -->
+  <app-search-bar [autos]="autoList" (selectAutoEvent)="updateAuto($event)"></app-search-bar>
+
+  <!-- D-6 : détails affichés seulement si une voiture est choisie -->
+  <section class="details" *ngIf="selectedAuto">
+    <div class="stage">
+      <img [src]="'photos/' + selectedAuto.photo" [alt]="selectedAuto.model">
+    </div>
+    <!-- La fiche ressemble à l'étiquette de prix posée sur le pare-brise -->
+    <div class="tag">
+      <p class="make">{{ selectedAuto.brand }}</p>
+      <h2>{{ selectedAuto.model }}</h2>
+      <p class="price">{{ selectedAuto.price }} <span>DNT</span></p>
+      <dl>
+        <div><dt>Power</dt><dd>{{ selectedAuto.power }} CV</dd></div>
+        <div><dt>Units available</dt><dd>{{ selectedAuto.availability }}</dd></div>
+      </dl>
+    </div>
+    <p class="description">{{ selectedAuto.description }}</p>
+  </section>
+</div>

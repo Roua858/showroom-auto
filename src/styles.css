@@ -1,0 +1,29 @@
+/* Polices installées avec : npm install @fontsource/barlow @fontsource/barlow-condensed */
+@import "@fontsource/barlow/400.css";
+@import "@fontsource/barlow/600.css";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/barlow-condensed/700.css";
+
+/* Couleurs du site, réutilisées avec var(--nom) */
+:root {
+  --green: #0b5d3b;
+  --green-dark: #07402a;
+  --tag: #ffd42e;
+  --ink: #17211d;
+  --grey: #5b6963;
+  --line: #d5ddd9;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: 'Barlow', Arial, sans-serif;
+}
+
+button, input { font: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--tag);
+  outline-offset: 2px;
+}
